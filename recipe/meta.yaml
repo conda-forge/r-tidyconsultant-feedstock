@@ -3,7 +3,7 @@
 
 package:
   name: r-tidyconsultant
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: da5303350ff3edd0a9e7ad68ccf6ee01dcc1f875184b505b533ef637e44d31ac
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
